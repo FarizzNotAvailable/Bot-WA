@@ -1,0 +1,14 @@
+{
+    "contacts": [
+        {
+            "name": "Budi Speed",
+            "number": "621234567890"
+        },
+        {
+            "name": "Vladimir Putin",
+            "number": "621234567890"
+        }
+    ],
+    "message": "Halo",
+    "repeat": 1
+}

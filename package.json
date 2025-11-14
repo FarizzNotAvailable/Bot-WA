@@ -1,0 +1,17 @@
+{
+  "name": "waautosender",
+  "version": "1.0.0",
+  "description": "Bot sederhana berbasis Node.js untuk mengirim pesan otomatis ke kontak WhatsApp yang telah ditentukan. Menggunakan library `whatsapp-web.js` untuk integrasi dengan WhatsApp Web.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.2"
+  }
+}
