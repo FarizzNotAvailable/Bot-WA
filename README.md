@@ -15,7 +15,7 @@ Bot sederhana berbasis Node.js untuk mengirim pesan otomatis ke kontak WhatsApp 
 - **Sistem operasi**: Windows, macOS, atau Linux.
 
 ## Instalasi
-1. **Clone atau unduh proyek**: Buat folder baru dan salin file `auto-send.js` dan `config.json` ke dalamnya.
+1. **Clone atau unduh proyek**: Buat folder baru dan salin file `index.js` dan `config.json` ke dalamnya.
 2. **Install Node.js**: Pastikan Node.js terinstall. Periksa dengan `node -v`.
 3. **Install dependensi**:
    - Buka terminal di folder proyek.
@@ -54,7 +54,7 @@ Edit file `config.json` sesuai kebutuhan. Contoh struktur:
 
 ## Penggunaan
 1. **Jalankan program**:
-   - Di terminal, jalankan `node auto-send.js`.
+   - Di terminal, jalankan `node index.js`.
 2. **Autentikasi**:
    - Pada pertama kali, QR code akan muncul di terminal.
    - Buka WhatsApp di ponsel Anda.
