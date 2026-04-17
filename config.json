@@ -3,8 +3,22 @@
             "name": "Faris",
             "number": "6289603307482",
             "type": "personal"
+        },
+        {
+            "name": "jogging",
+            "number": "120363408536053204",
+            "type": "group"
         }
     ],
-    "message": "Halo",
-    "repeat": 1
+    "templates": [{
+            "name": "Template 1",
+            "items": ["Faris", "jogging"]
+        },
+        {
+            "name": "Template 2",
+            "items": ["Faris"]
+        }
+    ],
+    "message": "Perulangan ke ",
+    "repeat": 99
 }
