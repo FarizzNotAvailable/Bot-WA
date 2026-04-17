@@ -1,12 +1,8 @@
 {
-    "contacts": [
-        {
-            "name": "Budi Speed",
-            "number": "621234567890"
-        },
-        {
-            "name": "Vladimir Putin",
-            "number": "621234567890"
+    "contacts": [{
+            "name": "Faris",
+            "number": "6289603307482",
+            "type": "personal"
         }
     ],
     "message": "Halo",
